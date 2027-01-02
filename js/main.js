@@ -1,4 +1,4 @@
-/* Gear Warriors: Camera, input and the frame loop. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Camera, input and the frame loop. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 /* ───────────────────────── framing: a straight side view, wide enough for the whole lane ───────────────────────── */
@@ -42,4 +42,4 @@ let last=0;function loop(t){requestAnimationFrame(loop);const raw=(t-last)/1000;
 window.gw={game,save,board,fx,cam,update,render,renderer,scene,camera,setFx,ui,start,next,toTitle,begin,KINDS,FOES,frame(n=1,dt=1/60){for(let i=0;i<n;i++)update(dt);render()}}; // handy for testing from the console
 $('ready').onclick=()=>{sfx.start();launch()};
 (async()=>{ui.settings();ui.coins();setFx(save.fx);resize();board.load(save.board);toTitle();for(const k of[0])dropBody(body3D(k,true));
-  board.show=1;board.want=1;update(1/60);await renderer.compileAsync(scene,camera);render();board.show=0;$('go').disabled=false;ui.phase();requestAnimationFrame(t=>{last=t;loop(t+.01)})})();
+  board.show=1;board.want=1;update(1/60);await renderer.compileAsync(scene,camera);render();board.show=0;$('go').disabled=false;ui.phase();update(1/60);render();requestAnimationFrame(t=>{last=t;loop(t+.01)})})();

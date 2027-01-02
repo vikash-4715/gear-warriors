@@ -1,4 +1,4 @@
-# Gear Warriors: Spin & Fight
+# Crank Tribe: Spin & Fight
 
 Spin the Gear. Summon the Warrior. Conquer the Battle!
 

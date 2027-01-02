@@ -1,4 +1,4 @@
-/* Gear Warriors: Labels, floating numbers, the helping hand and the reward cards. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Labels, floating numbers, the helping hand and the reward cards. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 let toastT=0;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('show'),2400)}

@@ -1,4 +1,4 @@
-/* Gear Warriors: Maths helpers and renderer. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Maths helpers and renderer. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 const {mergeGeometries,RoundedBoxGeometry}=THREE;

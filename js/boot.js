@@ -1,4 +1,4 @@
-/* Gear Warriors: starts the game. Waits for the local fonts (signs are painted with them), then loads each file in order. */
+/* Crank Tribe: starts the game. Waits for the local fonts (signs are painted with them), then loads each file in order. */
 'use strict';
 (()=>{
   const FILES=['lib/three.min.js','lib/three-addons.js','js/core.js','js/shapes.js','js/valley.js','js/trees.js','js/effects.js','js/fighters.js','js/house.js','js/board.js','js/battle.js','js/players.js','js/coach.js','js/sound.js','js/ui.js','js/main.js'];

@@ -1,4 +1,4 @@
-/* Gear Warriors: The coach. Recommends a gear after a win, and reviews a lost battle with ways to win it. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: The coach. Recommends a gear after a win, and reviews a lost battle with ways to win it. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 const gearName=c=>c.t==='n'?'Power '+c.lv:KINDS[c.k].name+(c.lv>1?' '+c.lv:'');

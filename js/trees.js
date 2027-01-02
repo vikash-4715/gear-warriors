@@ -1,4 +1,4 @@
-/* Gear Warriors: Real-looking trees: branching broadleaf trees and firs with drooping boughs, plus hills and birds. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Real-looking trees: branching broadleaf trees and firs with drooping boughs, plus hills and birds. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 /* ───────────────────────── leaf and needle pictures ───────────────────────── */

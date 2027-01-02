@@ -1,4 +1,4 @@
-/* Gear Warriors: All sound. The background tune and every game sound are made in code, on two separate volume controls. */
+/* Crank Tribe: All sound. The background tune and every game sound are made in code, on two separate volume controls. */
 'use strict';
 
 const sfx={A:null,level:0,want:0,beat:0,nextT:0,last:{},

@@ -1,4 +1,4 @@
-/* Gear Warriors: Shape helpers. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Shape helpers. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 /* ───────────────────────── geometry helpers ───────────────────────── */

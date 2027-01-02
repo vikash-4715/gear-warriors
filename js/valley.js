@@ -1,4 +1,4 @@
-/* Gear Warriors: The sunny valley: sky, clouds, mountains, cliffs, pines, grass, pond and path. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: The sunny valley: sky, clouds, mountains, cliffs, pines, grass, pond and path. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 /* ───────────────────────── day sky and sunlight ───────────────────────── */

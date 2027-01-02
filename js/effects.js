@@ -1,4 +1,4 @@
-/* Gear Warriors: Pond reflection, bloom, sun rays and the final picture. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Pond reflection, bloom, sun rays and the final picture. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 const fsCam=new THREE.OrthographicCamera(-1,1,1,-1,0,1),fsScene=new THREE.Scene(),fsGeo=new THREE.BufferGeometry();fsGeo.setAttribute('position',new THREE.Float32BufferAttribute([-1,-1,0,3,-1,0,-1,3,0],3));

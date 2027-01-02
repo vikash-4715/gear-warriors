@@ -1,4 +1,4 @@
-/* Gear Warriors: The tribe's house. It gets bigger on every level and gains new parts along the way. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: The tribe's house. It gets bigger on every level and gains new parts along the way. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 const HOUSE_PARTS=[[4,'side','a side room'],[8,'floor','an upper floor'],[13,'tower','a watchtower'],[19,'keep','a second, taller tower'],[26,'crown','a golden roof']];

@@ -1,4 +1,4 @@
-/* Gear Warriors: carved wood and painted signs over the sunny valley */
+/* Crank Tribe: carved wood and painted signs over the sunny valley */
 :root{color-scheme:light;--wood:#6b3a1a;--deep:#40200c;--sun:#ffc31f;--cream:#fff6df;--ink:#331705;--red:#e23c22;
   --t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px);--l:env(safe-area-inset-left,0px);--r:env(safe-area-inset-right,0px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}

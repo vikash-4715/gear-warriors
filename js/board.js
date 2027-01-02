@@ -1,4 +1,4 @@
-/* Gear Warriors: The gear board: pegs, golden crank, number gears, fighter gears, tray, linking, merging and spinning. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: The gear board: pegs, golden crank, number gears, fighter gears, tray, linking, merging and spinning. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 /* A piece is {t:'c'} the golden crank, {t:'n',lv} a number gear, or {t:'w',k,lv} a fighter gear. Slots 0..27 are pegs (seven columns, the outer two open one spot at a time), 28..31 the tray. */

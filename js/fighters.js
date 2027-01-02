@@ -1,4 +1,4 @@
-/* Gear Warriors: Little tribe fighters, built from round shapes and posed in code. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Little tribe fighters, built from round shapes and posed in code. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 /* turns = turns of the golden gear for one fighter. The rest belongs to the fighter: hp, dmg, rate (seconds a blow), speed, reach. */

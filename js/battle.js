@@ -1,7 +1,8 @@
-/* Gear Warriors: Saved progress, waves, fighting rules, hit effects and coins. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Saved progress, waves, fighting rules, hit effects and coins. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 /* ───────────────────────── saved progress ───────────────────────── */
+/* the save key keeps the game's first name, so nobody loses progress */
 const SAVE='gear-warriors-board',fresh=()=>{const b=Array(SLOTS).fill(null);b[CRANK]={t:'c'};b[CRANK+COLS]={t:'n',lv:1};b[PEGS]={t:'w',k:0,lv:1};return b};
 const widen=b=>b.length!==24?b:[...Array(SLOTS)].map((_,i)=>i>=PEGS?b[20+i-PEGS]:i%COLS&&i%COLS<COLS-1?b[floor(i/COLS)*5+i%COLS-1]:null); // boards saved before the side lines existed
 const save={name:'',level:1,coins:0,bought:0,tries:0,hist:[],sum:{win:0,loss:0,kills:0,coins:0,best:0},board:fresh(),music:.7,sound:.8,musicOn:true,soundOn:true,fx:'auto'};

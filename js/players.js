@@ -1,4 +1,4 @@
-/* Gear Warriors: Player name, army names and the top 100 table. Loaded in order by boot.js; the files share one scope. */
+/* Crank Tribe: Player name, army names and the top 100 table. Loaded in order by boot.js; the files share one scope. */
 'use strict';
 
 const RANKS=['Captain','Major','Sergeant','Colonel','General','Marshal','Corporal','Admiral','Havildar','Subedar','Brigadier','Scout'],CALLS=['Storm','Falcon','Cobra','Tiger','Blaze','Wolf','Rhino','Hawk','Titan','Vajra','Rudra','Shera','Bheem','Arjun','Raptor','Viper','Rocky','Bolt','Steel','Fury','Flint','Panther','Drona','Karna'];
